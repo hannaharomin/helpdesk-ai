@@ -1,37 +1,21 @@
 # HelpDesk AI - IT Support Chatbot
-A local, AI-powered IT support chatbot built with Python, PySide6, and Ollama.
+
+Built an AI-powered IT support chatbot using Python, PySide6, and LLaMA 3.2 via Ollama. Runs completely offline with no internet required. Covers password resets, hardware, software, and network issues with smart filters to keep conversations on topic.
+
+---
 
 ## Requirements
+
 - Python 3.10+
 - PySide6
-- Ollama with llama3.2 model
+- Ollama with LLaMA 3.2 model
 - requests library
 
-## Setup
+---
 
-### 1. Install Python dependencies
-```bash
-pip install PySide6 requests
-```
+## What It Does
 
-### 2. Install and run Ollama
-- Download from https://ollama.com
-- Pull the model:
-```bash
-ollama pull llama3.2
-```
-- Start Ollama (if not already running):
-```bash
-ollama serve
-```
-
-### 3. Run the chatbot
-```bash
-python main.py
-```
-
-## Features
-- 💬 Real-time AI streaming responses
+- 💬 Real-time AI streaming responses through a clean chat interface
 - 🔑 Password and account support
 - 💻 Hardware troubleshooting
 - 🛠️ Software and app issues
@@ -41,11 +25,51 @@ python main.py
 - 🔄 New Chat / reset button
 - 🔒 100% local, no data leaves your computer
 
-## Project Structure
+---
+
+## Setup
+
+### Step 1 — Install Python dependencies
+
+```bash
+pip install PySide6 requests
 ```
-helpdesk-ai/
-├── main.py          # App entry point
-├── chatbot.py       # AI logic and Ollama integration
-├── ui.py            # PySide6 chat interface
-└── knowledge.json   # IT support knowledge base
+
+### Step 2 — Install and run Ollama
+
+- Download from https://ollama.com
+- Pull the model:
+
+```bash
+ollama pull llama3.2
 ```
+
+- Start Ollama (if not already running):
+
+```bash
+ollama serve
+```
+
+### Step 3 — Run the chatbot
+
+```bash
+python main.py
+```
+
+---
+
+## Files
+
+| File | What it does |
+|---|---|
+| `main.py` | App entry point |
+| `chatbot.py` | AI logic and Ollama integration |
+| `ui.py` | PySide6 chat interface |
+| `knowledge.json` | IT support knowledge base |
+
+---
+
+## Author
+
+Hannah Aromin
+[GitHub](https://github.com/hannaharomin) · [LinkedIn](https://linkedin.com/in/hannah-aromin)
