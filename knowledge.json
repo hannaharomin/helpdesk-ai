@@ -1,0 +1,37 @@
+{
+  "company_name": "HelpDesk AI",
+  "version": "1.0",
+  "categories": {
+    "password": {
+      "keywords": ["password", "reset", "forgot", "locked", "can't login", "cant login", "login", "sign in", "signin", "credentials", "account locked", "unlock"],
+      "context": "User is having password or account access issues."
+    },
+    "hardware": {
+      "keywords": ["computer", "laptop", "screen", "monitor", "keyboard", "mouse", "printer", "not turning on", "won't turn on", "slow", "freezing", "frozen", "crashed", "crash", "black screen", "blue screen", "bsod", "overheating", "hot", "fan", "battery", "charger", "charging", "usb", "port", "headphones", "audio", "sound", "speaker", "webcam", "camera", "cpu", "gpu", "ram", "memory", "processor", "graphics card", "motherboard", "desktop", "pc", "mac", "imac", "macbook", "surface", "tablet", "ipad", "phone", "smartphone", "display", "pixel", "resolution", "hdmi", "vga", "displayport", "docking station", "dock", "hub", "cable", "cord", "power supply", "psu", "hard drive", "ssd", "nvme", "drive", "disk", "device", "hardware", "component", "broken", "damaged", "not working", "won't work", "doesn't work", "help", "issue", "problem", "trouble", "fix"],
+      "context": "User is experiencing hardware or device issues."
+    },
+    "software": {
+      "keywords": ["app", "application", "software", "install", "uninstall", "update", "upgrade", "not opening", "won't open", "crashing", "error", "bug", "virus", "malware", "antivirus", "windows", "mac", "macos", "office", "excel", "word", "outlook", "teams", "zoom", "browser", "chrome", "firefox", "safari", "driver", "drivers", "operating system", "os", "restart", "reboot", "microsoft", "apple", "google", "adobe", "slack", "skype", "program", "process", "task manager", "startup", "boot", "loading", "stuck", "hang", "hangs", "unresponsive", "license", "activation", "subscription", "account"],
+      "context": "User is experiencing software, application, or OS issues."
+    },
+    "network": {
+      "keywords": ["internet", "wifi", "wi-fi", "network", "connection", "connected", "no internet", "slow internet", "vpn", "ethernet", "cable", "router", "modem", "ip address", "dns", "firewall", "proxy", "bandwidth", "disconnecting", "drops", "lag", "latency", "ping"],
+      "context": "User is experiencing network or connectivity issues."
+    },
+    "email": {
+      "keywords": ["email", "e-mail", "outlook", "gmail", "inbox", "spam", "not receiving", "can't send", "attachment", "signature", "calendar", "meeting invite"],
+      "context": "User is having email related issues."
+    },
+    "storage": {
+      "keywords": ["storage", "disk", "hard drive", "ssd", "full", "space", "files", "backup", "cloud", "onedrive", "google drive", "dropbox", "deleted", "lost files", "recover", "download", "upload"],
+      "context": "User is experiencing storage, file, or backup issues."
+    },
+    "permissions": {
+      "keywords": ["permission", "access", "denied", "forbidden", "admin", "administrator", "it department", "request access", "share", "folder access", "drive access"],
+      "context": "User needs access or permission related help."
+    }
+  },
+  "escalation_triggers": ["urgent", "emergency", "critical", "down", "outage", "nobody can", "entire team", "all users", "production", "data loss", "breach", "hacked", "ransomware"],
+  "greetings": ["hi", "hello", "hey", "good morning", "good afternoon", "good evening", "howdy", "sup", "what's up"],
+  "farewells": ["bye", "goodbye", "thanks", "thank you", "that's all", "done", "exit", "quit"]
+}
